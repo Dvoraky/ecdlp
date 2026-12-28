@@ -1,0 +1,7 @@
+# Verificado em Python 3.11.4 (Windows) com qiskit 2.4.1, qiskit-aer 0.17.2, numpy 2.4.4,
+# scipy 1.17.1 e pytest 9.1.1. A autora do pacote usou Python 3.14, qiskit 2.3.1 e qiskit-aer 0.17.2 (Linux).
+qiskit>=2.3
+qiskit-aer>=0.17
+numpy
+pytest>=9
+scipy        # opcional: dois testes de estatística usam scipy.stats (pytest.importorskip)

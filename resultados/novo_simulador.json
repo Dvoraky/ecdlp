@@ -1,0 +1,1371 @@
+{
+ "gerado_em": "2026-11-17 23:43:02",
+ "experimentos": [
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 1946,
+   "clbits": 0,
+   "corretos": 10,
+   "falhas": [],
+   "s_por_entrada": 0.00028,
+   "portas_por_s": 7065811,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0048,
+     "pico_mb": 82.0
+    },
+    "compilar": {
+     "s": 0.0036,
+     "pico_mb": 82.0
+    },
+    "executar": {
+     "s": 0.0028,
+     "pico_mb": 82.0
+    }
+   },
+   "pico_mb": 82.0,
+   "s_total": 0.011,
+   "experimento": "pa:p5:lean:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 1946,
+   "corretos": 10,
+   "s_por_entrada": 0.0002,
+   "etapas": {
+    "construir": {
+     "s": 0.0015,
+     "pico_mb": 82.0
+    },
+    "simular": {
+     "s": 0.0005,
+     "pico_mb": 82.0
+    }
+   },
+   "pico_mb": 82.0,
+   "s_total": 0.002,
+   "experimento": "pa:p5:lean:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 2264,
+   "clbits": 0,
+   "corretos": 10,
+   "falhas": [],
+   "s_por_entrada": 0.00032,
+   "portas_por_s": 7031329,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0054,
+     "pico_mb": 82.0
+    },
+    "compilar": {
+     "s": 0.0046,
+     "pico_mb": 82.0
+    },
+    "executar": {
+     "s": 0.0032,
+     "pico_mb": 82.0
+    }
+   },
+   "pico_mb": 82.0,
+   "s_total": 0.013,
+   "experimento": "pa:p5:cdkm:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 2264,
+   "corretos": 10,
+   "s_por_entrada": 0.0002,
+   "etapas": {
+    "construir": {
+     "s": 0.0015,
+     "pico_mb": 82.0
+    },
+    "simular": {
+     "s": 0.0005,
+     "pico_mb": 82.0
+    }
+   },
+   "pico_mb": 82.0,
+   "s_total": 0.002,
+   "experimento": "pa:p5:cdkm:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.23
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 1946,
+   "corretos": 10,
+   "s_por_entrada": 0.06676,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 0.6676,
+     "pico_mb": 158.6
+    }
+   },
+   "pico_mb": 158.6,
+   "s_total": 0.668,
+   "experimento": "pa:p5:lean:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.98
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 2264,
+   "corretos": 10,
+   "s_por_entrada": 0.05781,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 0.5781,
+     "pico_mb": 153.6
+    }
+   },
+   "pico_mb": 153.6,
+   "s_total": 0.578,
+   "experimento": "pa:p5:cdkm:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.9
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 6,
+   "qubits": 30,
+   "portas": 6821,
+   "corretos": 6,
+   "s_por_entrada": 0.23517,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 1.411,
+     "pico_mb": 246.5
+    }
+   },
+   "pico_mb": 246.5,
+   "s_total": 1.411,
+   "experimento": "pa:p5:divsteps:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 1.82
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4772,
+   "clbits": 0,
+   "corretos": 38,
+   "falhas": [],
+   "s_por_entrada": 0.00064,
+   "portas_por_s": 7432661,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0106,
+     "pico_mb": 82.0
+    },
+    "compilar": {
+     "s": 0.0088,
+     "pico_mb": 82.1
+    },
+    "executar": {
+     "s": 0.0244,
+     "pico_mb": 82.1
+    }
+   },
+   "pico_mb": 82.1,
+   "s_total": 0.044,
+   "experimento": "pa:p13:lean:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.27
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4772,
+   "corretos": 38,
+   "s_por_entrada": 9e-05,
+   "etapas": {
+    "construir": {
+     "s": 0.0024,
+     "pico_mb": 82.3
+    },
+    "simular": {
+     "s": 0.001,
+     "pico_mb": 82.3
+    }
+   },
+   "pico_mb": 82.3,
+   "s_total": 0.003,
+   "experimento": "pa:p13:lean:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.23
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4716,
+   "clbits": 0,
+   "corretos": 38,
+   "falhas": [],
+   "s_por_entrada": 0.00066,
+   "portas_por_s": 7147938,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0101,
+     "pico_mb": 82.0
+    },
+    "compilar": {
+     "s": 0.0088,
+     "pico_mb": 82.1
+    },
+    "executar": {
+     "s": 0.0251,
+     "pico_mb": 82.1
+    }
+   },
+   "pico_mb": 82.1,
+   "s_total": 0.044,
+   "experimento": "pa:p13:cdkm:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.27
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4716,
+   "corretos": 38,
+   "s_por_entrada": 9e-05,
+   "etapas": {
+    "construir": {
+     "s": 0.0024,
+     "pico_mb": 82.3
+    },
+    "simular": {
+     "s": 0.001,
+     "pico_mb": 82.5
+    }
+   },
+   "pico_mb": 82.5,
+   "s_total": 0.003,
+   "experimento": "pa:p13:cdkm:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4772,
+   "corretos": 38,
+   "s_por_entrada": 0.08592,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 3.2649,
+     "pico_mb": 190.3
+    }
+   },
+   "pico_mb": 190.3,
+   "s_total": 3.265,
+   "experimento": "pa:p13:lean:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 3.61
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 27,
+   "portas": 4716,
+   "corretos": 38,
+   "s_por_entrada": 0.06644,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 2.5249,
+     "pico_mb": 178.1
+    }
+   },
+   "pico_mb": 178.1,
+   "s_total": 2.525,
+   "experimento": "pa:p13:cdkm:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 2.86
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 6,
+   "qubits": 35,
+   "portas": 14614,
+   "corretos": 6,
+   "s_por_entrada": 0.43741,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 2.6245,
+     "pico_mb": 315.0
+    }
+   },
+   "pico_mb": 315.0,
+   "s_total": 2.624,
+   "experimento": "pa:p13:divsteps:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 3.1
+  },
+  {
+   "metodo": "aer_sv",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 1946,
+   "corretos": 10,
+   "s_por_entrada": 1.14787,
+   "aer": "statevector",
+   "etapas": {
+    "executar": {
+     "s": 11.4787,
+     "pico_mb": 163.8
+    }
+   },
+   "pico_mb": 163.8,
+   "s_total": 11.479,
+   "experimento": "pa:p5:lean:aer_sv",
+   "mem_limite": "4G",
+   "s_parede_processo": 11.8
+  },
+  {
+   "metodo": "aer_sv",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 19,
+   "portas": 2264,
+   "corretos": 10,
+   "s_por_entrada": 1.47341,
+   "aer": "statevector",
+   "etapas": {
+    "executar": {
+     "s": 14.7341,
+     "pico_mb": 169.0
+    }
+   },
+   "pico_mb": 169.0,
+   "s_total": 14.734,
+   "experimento": "pa:p5:cdkm:aer_sv",
+   "mem_limite": "4G",
+   "s_parede_processo": 15.06
+  },
+  {
+   "metodo": "compat",
+   "itens": [
+    {
+     "modo": "lean",
+     "exportacao": "unitary",
+     "resultado": "aceito"
+    },
+    {
+     "modo": "lean",
+     "exportacao": "dynamic",
+     "resultado": "SuperposicaoError na porta 'h' (medição na base X)"
+    },
+    {
+     "modo": "cdkm",
+     "exportacao": "unitary",
+     "resultado": "aceito"
+    },
+    {
+     "modo": "cdkm",
+     "exportacao": "dynamic",
+     "resultado": "aceito"
+    },
+    {
+     "modo": "divsteps",
+     "exportacao": "unitary",
+     "resultado": "exportação recusada pelo projeto: operação não unitária 'mbu:0': use mode='dynamic'"
+    },
+    {
+     "modo": "divsteps",
+     "exportacao": "dynamic",
+     "resultado": "SuperposicaoError na porta 'h' (medição na base X)"
+    }
+   ],
+   "experimento": "compat",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.54
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 53,
+   "portas": 26388,
+   "clbits": 0,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.00351,
+   "portas_por_s": 7525271,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0528,
+     "pico_mb": 82.9
+    },
+    "compilar": {
+     "s": 0.0473,
+     "pico_mb": 84.7
+    },
+    "executar": {
+     "s": 0.1122,
+     "pico_mb": 84.7
+    }
+   },
+   "pico_mb": 84.7,
+   "s_total": 0.212,
+   "experimento": "pa:p251:lean:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.44
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 53,
+   "portas": 26388,
+   "corretos": 32,
+   "s_por_entrada": 0.00046,
+   "etapas": {
+    "construir": {
+     "s": 0.01,
+     "pico_mb": 84.5
+    },
+    "simular": {
+     "s": 0.0048,
+     "pico_mb": 84.5
+    }
+   },
+   "pico_mb": 84.5,
+   "s_total": 0.015,
+   "experimento": "pa:p251:lean:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 53,
+   "portas": 21740,
+   "clbits": 0,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.00303,
+   "portas_por_s": 7178614,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0442,
+     "pico_mb": 82.8
+    },
+    "compilar": {
+     "s": 0.0419,
+     "pico_mb": 84.5
+    },
+    "executar": {
+     "s": 0.0969,
+     "pico_mb": 84.5
+    }
+   },
+   "pico_mb": 84.5,
+   "s_total": 0.183,
+   "experimento": "pa:p251:cdkm:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.41
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 53,
+   "portas": 21740,
+   "corretos": 32,
+   "s_por_entrada": 0.0004,
+   "etapas": {
+    "construir": {
+     "s": 0.0088,
+     "pico_mb": 84.3
+    },
+    "simular": {
+     "s": 0.0041,
+     "pico_mb": 84.6
+    }
+   },
+   "pico_mb": 84.6,
+   "s_total": 0.013,
+   "experimento": "pa:p251:cdkm:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 66,
+   "portas": 43474,
+   "clbits": 0,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.0056,
+   "portas_por_s": 7763557,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0901,
+     "pico_mb": 84.2
+    },
+    "compilar": {
+     "s": 0.0778,
+     "pico_mb": 87.6
+    },
+    "executar": {
+     "s": 0.1792,
+     "pico_mb": 87.6
+    }
+   },
+   "pico_mb": 87.6,
+   "s_total": 0.347,
+   "experimento": "pa:p1021:lean:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.57
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 66,
+   "portas": 43474,
+   "corretos": 32,
+   "s_por_entrada": 0.0009,
+   "etapas": {
+    "construir": {
+     "s": 0.0207,
+     "pico_mb": 86.2
+    },
+    "simular": {
+     "s": 0.0081,
+     "pico_mb": 86.5
+    }
+   },
+   "pico_mb": 86.5,
+   "s_total": 0.029,
+   "experimento": "pa:p1021:lean:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.26
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 66,
+   "portas": 34674,
+   "clbits": 0,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.00472,
+   "portas_por_s": 7341810,
+   "exportacao": "unitario",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0742,
+     "pico_mb": 83.9
+    },
+    "compilar": {
+     "s": 0.0648,
+     "pico_mb": 86.7
+    },
+    "executar": {
+     "s": 0.1511,
+     "pico_mb": 86.7
+    }
+   },
+   "pico_mb": 86.7,
+   "s_total": 0.29,
+   "experimento": "pa:p1021:cdkm:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.52
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (cdkm)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 66,
+   "portas": 34674,
+   "corretos": 32,
+   "s_por_entrada": 0.00077,
+   "etapas": {
+    "construir": {
+     "s": 0.018,
+     "pico_mb": 85.4
+    },
+    "simular": {
+     "s": 0.0067,
+     "pico_mb": 85.6
+    }
+   },
+   "pico_mb": 85.6,
+   "s_total": 0.025,
+   "experimento": "pa:p1021:cdkm:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.26
+  },
+  {
+   "metodo": "novo",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^32-…",
+   "n": 32,
+   "entradas": 4,
+   "qubits": 235,
+   "portas": 226041,
+   "corretos": 4,
+   "s_por_entrada": 0.02904,
+   "portas_por_s": 7782608,
+   "etapas": {
+    "construir_qc": {
+     "s": 0.3529,
+     "pico_mb": 96.4
+    },
+    "compilar": {
+     "s": 0.3978,
+     "pico_mb": 112.3
+    },
+    "executar": {
+     "s": 0.1162,
+     "pico_mb": 112.3
+    }
+   },
+   "pico_mb": 112.3,
+   "s_total": 0.867,
+   "experimento": "mul:32:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 1.11
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^32-…",
+   "n": 32,
+   "entradas": 4,
+   "qubits": 235,
+   "portas": 226041,
+   "corretos": 4,
+   "s_por_entrada": 0.02792,
+   "etapas": {
+    "construir+simular": {
+     "s": 0.1117,
+     "pico_mb": 86.1
+    }
+   },
+   "pico_mb": 86.1,
+   "s_total": 0.112,
+   "experimento": "mul:32:stream",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.34
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^32-…",
+   "n": 32,
+   "entradas": 64,
+   "qubits": 235,
+   "portas": 226041,
+   "corretos": 64,
+   "s_por_entrada": 0.00189,
+   "etapas": {
+    "construir+simular": {
+     "s": 0.121,
+     "pico_mb": 86.6
+    }
+   },
+   "pico_mb": 86.6,
+   "s_total": 0.121,
+   "experimento": "mul:32:stream64",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.35
+  },
+  {
+   "metodo": "novo",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^64-…",
+   "n": 64,
+   "entradas": 4,
+   "qubits": 469,
+   "portas": 914387,
+   "corretos": 4,
+   "s_por_entrada": 0.11666,
+   "portas_por_s": 7837997,
+   "etapas": {
+    "construir_qc": {
+     "s": 1.4682,
+     "pico_mb": 146.0
+    },
+    "compilar": {
+     "s": 1.6605,
+     "pico_mb": 208.5
+    },
+    "executar": {
+     "s": 0.4666,
+     "pico_mb": 208.5
+    }
+   },
+   "pico_mb": 208.5,
+   "s_total": 3.595,
+   "experimento": "mul:64:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 3.85
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^64-…",
+   "n": 64,
+   "entradas": 4,
+   "qubits": 469,
+   "portas": 914387,
+   "corretos": 4,
+   "s_por_entrada": 0.12277,
+   "etapas": {
+    "construir+simular": {
+     "s": 0.4911,
+     "pico_mb": 100.9
+    }
+   },
+   "pico_mb": 100.9,
+   "s_total": 0.491,
+   "experimento": "mul:64:stream",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.72
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^64-…",
+   "n": 64,
+   "entradas": 64,
+   "qubits": 469,
+   "portas": 914387,
+   "corretos": 64,
+   "s_por_entrada": 0.00804,
+   "etapas": {
+    "construir+simular": {
+     "s": 0.5148,
+     "pico_mb": 101.2
+    }
+   },
+   "pico_mb": 101.2,
+   "s_total": 0.515,
+   "experimento": "mul:64:stream64",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.74
+  },
+  {
+   "metodo": "novo",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^128-…",
+   "n": 128,
+   "entradas": 4,
+   "qubits": 939,
+   "portas": 3734273,
+   "corretos": 4,
+   "s_por_entrada": 0.4972,
+   "portas_por_s": 7510531,
+   "etapas": {
+    "construir_qc": {
+     "s": 6.0916,
+     "pico_mb": 348.1
+    },
+    "compilar": {
+     "s": 6.6543,
+     "pico_mb": 602.9
+    },
+    "executar": {
+     "s": 1.9888,
+     "pico_mb": 603.1
+    }
+   },
+   "pico_mb": 603.1,
+   "s_total": 14.735,
+   "experimento": "mul:128:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 15.05
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^128-…",
+   "n": 128,
+   "entradas": 4,
+   "qubits": 939,
+   "portas": 3734273,
+   "corretos": 4,
+   "s_por_entrada": 0.5261,
+   "etapas": {
+    "construir+simular": {
+     "s": 2.1044,
+     "pico_mb": 161.0
+    }
+   },
+   "pico_mb": 161.0,
+   "s_total": 2.104,
+   "experimento": "mul:128:stream",
+   "mem_limite": "4G",
+   "s_parede_processo": 2.34
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=2^128-…",
+   "n": 128,
+   "entradas": 64,
+   "qubits": 939,
+   "portas": 3734273,
+   "corretos": 64,
+   "s_por_entrada": 0.03494,
+   "etapas": {
+    "construir+simular": {
+     "s": 2.2364,
+     "pico_mb": 161.0
+    }
+   },
+   "pico_mb": 161.0,
+   "s_total": 2.236,
+   "experimento": "mul:128:stream64",
+   "mem_limite": "4G",
+   "s_parede_processo": 2.47
+  },
+  {
+   "metodo": "novo",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=secp256k1",
+   "n": 256,
+   "entradas": 4,
+   "qubits": 1877,
+   "portas": 15113447,
+   "corretos": 4,
+   "s_por_entrada": 1.94129,
+   "portas_por_s": 7785247,
+   "etapas": {
+    "construir_qc": {
+     "s": 26.8205,
+     "pico_mb": 1167.6
+    },
+    "compilar": {
+     "s": 26.868,
+     "pico_mb": 2205.1
+    },
+    "executar": {
+     "s": 7.7652,
+     "pico_mb": 2205.3
+    }
+   },
+   "pico_mb": 2205.3,
+   "s_total": 61.454,
+   "experimento": "mul:256:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 61.94
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=secp256k1",
+   "n": 256,
+   "entradas": 4,
+   "qubits": 1877,
+   "portas": 15113447,
+   "corretos": 4,
+   "s_por_entrada": 2.50563,
+   "etapas": {
+    "construir+simular": {
+     "s": 10.0225,
+     "pico_mb": 399.3
+    }
+   },
+   "pico_mb": 399.3,
+   "s_total": 10.023,
+   "experimento": "mul:256:stream",
+   "mem_limite": "4G",
+   "s_parede_processo": 10.27
+  },
+  {
+   "metodo": "stream",
+   "circuito": "multiplicação modular in-place (lean)",
+   "instancia": "q=secp256k1",
+   "n": 256,
+   "entradas": 64,
+   "qubits": 1877,
+   "portas": 15113447,
+   "corretos": 64,
+   "s_por_entrada": 0.15913,
+   "etapas": {
+    "construir+simular": {
+     "s": 10.1844,
+     "pico_mb": 399.6
+    }
+   },
+   "pico_mb": 399.6,
+   "s_total": 10.184,
+   "experimento": "mul:256:stream64",
+   "mem_limite": "4G",
+   "s_parede_processo": 10.43
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (lean)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 4,
+   "qubits": 53,
+   "portas": 26388,
+   "corretos": 4,
+   "s_por_entrada": 0.44301,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 1.772,
+     "pico_mb": 261.8
+    }
+   },
+   "pico_mb": 261.8,
+   "s_total": 1.772,
+   "experimento": "pa:p251:lean:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 2.18
+  },
+  {
+   "metodo": "aer_mps",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 4,
+   "qubits": 61,
+   "portas": 69426,
+   "corretos": 4,
+   "s_por_entrada": 2.12236,
+   "aer": "matrix_product_state",
+   "etapas": {
+    "executar": {
+     "s": 8.4894,
+     "pico_mb": 683.1
+    }
+   },
+   "pico_mb": 683.1,
+   "s_total": 8.489,
+   "experimento": "pa:p251:divsteps:aer_mps",
+   "mem_limite": "4G",
+   "s_parede_processo": 9.32
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 30,
+   "portas": 5649,
+   "corretos": 10,
+   "s_por_entrada": 0.00055,
+   "etapas": {
+    "construir": {
+     "s": 0.0044,
+     "pico_mb": 82.5
+    },
+    "simular": {
+     "s": 0.0011,
+     "pico_mb": 82.7
+    }
+   },
+   "pico_mb": 82.7,
+   "s_total": 0.006,
+   "experimento": "pa:p5:divsteps:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 35,
+   "portas": 11962,
+   "corretos": 38,
+   "s_por_entrada": 0.00026,
+   "etapas": {
+    "construir": {
+     "s": 0.0075,
+     "pico_mb": 83.6
+    },
+    "simular": {
+     "s": 0.0023,
+     "pico_mb": 83.8
+    }
+   },
+   "pico_mb": 83.8,
+   "s_total": 0.01,
+   "experimento": "pa:p13:divsteps:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.24
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 61,
+   "portas": 55846,
+   "corretos": 32,
+   "s_por_entrada": 0.00114,
+   "etapas": {
+    "construir": {
+     "s": 0.0261,
+     "pico_mb": 88.1
+    },
+    "simular": {
+     "s": 0.0105,
+     "pico_mb": 88.3
+    }
+   },
+   "pico_mb": 88.3,
+   "s_total": 0.037,
+   "experimento": "pa:p251:divsteps:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.27
+  },
+  {
+   "metodo": "revsim",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 74,
+   "portas": 90328,
+   "corretos": 32,
+   "s_por_entrada": 0.00196,
+   "etapas": {
+    "construir": {
+     "s": 0.0455,
+     "pico_mb": 92.8
+    },
+    "simular": {
+     "s": 0.0171,
+     "pico_mb": 93.0
+    }
+   },
+   "pico_mb": 93.0,
+   "s_total": 0.063,
+   "experimento": "pa:p1021:divsteps:revsim",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.3
+  },
+  {
+   "metodo": "stream",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "secp256k1",
+   "n": 256,
+   "entradas": 4,
+   "qubits": 903,
+   "portas": 12169445,
+   "corretos": 4,
+   "s_por_entrada": 2.40212,
+   "etapas": {
+    "construir+simular": {
+     "s": 9.6085,
+     "pico_mb": 83.2
+    }
+   },
+   "pico_mb": 83.2,
+   "s_total": 9.608,
+   "experimento": "pa:secp256k1:divsteps:stream",
+   "mem_limite": "4G",
+   "s_parede_processo": 9.87
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p5",
+   "n": 3,
+   "entradas": 10,
+   "qubits": 30,
+   "portas": 6833,
+   "clbits": 4096,
+   "corretos": 10,
+   "falhas": [],
+   "s_por_entrada": 0.00133,
+   "portas_por_s": 5153863,
+   "exportacao": "certificacao",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0157,
+     "pico_mb": 83.4
+    },
+    "compilar": {
+     "s": 0.0127,
+     "pico_mb": 84.1
+    },
+    "executar": {
+     "s": 0.0133,
+     "pico_mb": 84.3
+    }
+   },
+   "pico_mb": 84.3,
+   "s_total": 0.042,
+   "experimento": "pa:p5:divsteps:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.28
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p13",
+   "n": 4,
+   "entradas": 38,
+   "qubits": 35,
+   "portas": 14248,
+   "clbits": 4096,
+   "corretos": 38,
+   "falhas": [],
+   "s_por_entrada": 0.00251,
+   "portas_por_s": 5675419,
+   "exportacao": "certificacao",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.0295,
+     "pico_mb": 83.6
+    },
+    "compilar": {
+     "s": 0.0256,
+     "pico_mb": 84.9
+    },
+    "executar": {
+     "s": 0.0954,
+     "pico_mb": 85.1
+    }
+   },
+   "pico_mb": 85.1,
+   "s_total": 0.15,
+   "experimento": "pa:p13:divsteps:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.39
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p251",
+   "n": 8,
+   "entradas": 32,
+   "qubits": 61,
+   "portas": 65432,
+   "clbits": 12288,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.01031,
+   "portas_por_s": 6344983,
+   "exportacao": "certificacao",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.1263,
+     "pico_mb": 88.4
+    },
+    "compilar": {
+     "s": 0.1159,
+     "pico_mb": 94.6
+    },
+    "executar": {
+     "s": 0.33,
+     "pico_mb": 94.9
+    }
+   },
+   "pico_mb": 94.9,
+   "s_total": 0.572,
+   "experimento": "pa:p251:divsteps:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 0.81
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "p1021",
+   "n": 10,
+   "entradas": 32,
+   "qubits": 74,
+   "portas": 105394,
+   "clbits": 16384,
+   "corretos": 32,
+   "falhas": [],
+   "s_por_entrada": 0.01757,
+   "portas_por_s": 6000181,
+   "exportacao": "certificacao",
+   "etapas": {
+    "construir_qc": {
+     "s": 0.2111,
+     "pico_mb": 91.8
+    },
+    "compilar": {
+     "s": 0.1891,
+     "pico_mb": 101.3
+    },
+    "executar": {
+     "s": 0.5621,
+     "pico_mb": 101.7
+    }
+   },
+   "pico_mb": 101.7,
+   "s_total": 0.962,
+   "experimento": "pa:p1021:divsteps:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 1.2
+  },
+  {
+   "metodo": "novo",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "secp256k1",
+   "n": 256,
+   "entradas": 4,
+   "qubits": 903,
+   "portas": 12171083,
+   "clbits": 4096,
+   "corretos": 4,
+   "falhas": [],
+   "s_por_entrada": 1.68635,
+   "portas_por_s": 7217427,
+   "exportacao": "certificacao",
+   "etapas": {
+    "construir_qc": {
+     "s": 22.7537,
+     "pico_mb": 693.9
+    },
+    "compilar": {
+     "s": 23.2654,
+     "pico_mb": 1798.0
+    },
+    "executar": {
+     "s": 6.7454,
+     "pico_mb": 1798.0
+    }
+   },
+   "pico_mb": 1798.0,
+   "s_total": 52.764,
+   "experimento": "pa:secp256k1:divsteps:novo",
+   "mem_limite": "4G",
+   "s_parede_processo": 53.26
+  },
+  {
+   "metodo": "stream",
+   "circuito": "adição de pontos (divsteps)",
+   "instancia": "secp256k1",
+   "n": 256,
+   "entradas": 64,
+   "qubits": 903,
+   "portas": 12169505,
+   "corretos": 64,
+   "s_por_entrada": 0.15724,
+   "etapas": {
+    "construir+simular": {
+     "s": 10.0636,
+     "pico_mb": 83.3
+    }
+   },
+   "pico_mb": 83.3,
+   "s_total": 10.064,
+   "experimento": "pa:secp256k1:divsteps:stream64",
+   "mem_limite": "4G",
+   "s_parede_processo": 10.61
+  }
+ ]
+}

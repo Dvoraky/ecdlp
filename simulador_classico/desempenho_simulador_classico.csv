@@ -1,0 +1,6 @@
+circuito,qubits,folhas,ccx,cx,construir_s,compilar_s,executar_s,folhas_por_s,correto
+CDKM full n=999,2000,5995,1998,3997,0.226,0.068,0.0052,1157984,True
+CDKM full n=4999,10000,29995,9998,19997,0.956,0.381,0.0251,1195973,True
+HRS multiplicador n=64,257,64,0,0,13.753,0.292,0.0084,7577,True
+HRS multiplicador n=128,513,128,0,0,55.844,1.82,0.0365,3509,True
+plano aleatório x/cx/ccx,2000,1000000,399593,400831,11.333,5.293,0.4518,2213564,True

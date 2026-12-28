@@ -1,0 +1,1066 @@
+{
+ "descricao": "Adição de pontos secp256k1 com inversão por divsteps (novo SOTA de qubits): contagens medidas por CountingBuilder, falha por união e validação por StreamSimBuilder",
+ "fonte": "scripts/novo_sota.py; ecdlp_opt/point_add.py (inversion='divsteps'), ecdlp_opt/divsteps.py, resultados/divsteps_params_secp256k1.json",
+ "gerado_em": "2026-11-17 23:48:09",
+ "python": "3.14.9",
+ "curva": {
+  "nome": "secp256k1",
+  "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f",
+  "n": 256,
+  "a": 0,
+  "b": 7,
+  "G": [
+   "0x79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+   "0x483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8"
+  ],
+  "ordem": "0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141"
+ },
+ "plano_divsteps": {
+  "T": 533,
+  "jstore": 7,
+  "R": 292,
+  "K": 32,
+  "Wz": 7,
+  "mode": "budgeted",
+  "wstar": "0xf728b4fa42485e3a0a5d2f346baa9455e3e70682c2094cac629f6fbed82c07cf",
+  "registradores_2R+K+Wz": 623
+ },
+ "backends": {
+  "orcamentada": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=58, cmp=gidney, zero_safe)",
+  "exata": "SparseBackend(q=2^256-4294968273, exato, K=256, B=17, cmp=ttk)",
+  "orcamentada_B16": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=16, cmp=ttk, zero_safe)"
+ },
+ "convencoes": {
+  "toffoli": "ccx + cswap + and_c (and_u = 0: descomputação por medição)",
+  "qubits": "pico físico = 2n + w + pool.num_created (não high_water)",
+  "medicoes": "mbu (medição na base X + reset, corrigida por zfix)",
+  "profundidade": "ASAP por qubit (metrics.builder_metrics)"
+ },
+ "principal": {
+  "variante": "orcamentada",
+  "w": 1,
+  "backend": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=58, cmp=gidney, zero_safe)",
+  "qubits": 903,
+  "toffoli": 3960191,
+  "toffoli_depth": 3953685,
+  "depth": 10748185,
+  "gates": 12169505,
+  "medicoes_mbu": 1578,
+  "correcoes_zfix": 1578,
+  "and_u (descomputações por medição)": 685309,
+  "TQ": 3576052473,
+  "checks": {
+   "qubits_medidos_igual_formula": true,
+   "toffoli_medido_igual_formula": true,
+   "etapas_medidas_igual_formula": true,
+   "mbu_igual_zfix_igual_2(T+n)": true,
+   "pool_limpo_ao_fim": true
+  },
+  "segundos_contagem": 13.18,
+  "toffoli_formula": 3960191,
+  "qubits_formula": 903,
+  "toffoli_por_etapa": {
+   "c": 0,
+   "classificacao": 769,
+   "lookups": 0,
+   "mod_add_sub": 2975,
+   "divsteps_div": 1867633,
+   "mod_square_sub": 183572,
+   "divsteps_mul": 1903440,
+   "mod_neg": 1017,
+   "transicoes": 16,
+   "descomputacao": 769
+  },
+  "toffoli_por_categoria": {
+   "caminhadas": {
+    "D.F (direta, inversão de λ)": 608867,
+    "D.R (reversa)": 619612,
+    "M.F (direta, apaga λ)": 608867,
+    "M.R (reversa)": 619612,
+    "total": 2456958,
+    "decodificadores (incluídos em R)": 22556
+   },
+   "multiplicacoes": {
+    "produto a·fv (Horner LSB-first; fv dobrado: n termos, 3×)": 613824,
+    "dobra/desdobra de fv (2×)": 4480,
+    "mod_mul_add n×n (fase de D 2×, T' de M 1×)": 600597,
+    "total": 1218901
+   },
+   "halvings (3 × T mod_halve, embutidas no Horner LSB-first)": 91143,
+   "mod_neg do sinal σ (3×)": 3051,
+   "quadrado (mod_square_sub controlado)": 183572,
+   "lookups_classificacao": {
+    "c": 0,
+    "classificacao": 769,
+    "lookups": 0,
+    "transicoes": 16,
+    "descomputacao": 769,
+    "total": 1554
+   },
+   "mod_add_sub (5 somas/subtrações modulares)": 2975,
+   "mod_neg (passo f)": 1017,
+   "truque w = 0 (4 is_zero)": 1020,
+   "total": 3960191
+  },
+  "fases_por_etapa": {
+   "c": {
+    "toffoli": 0,
+    "toffoli_depth": 0,
+    "depth": 0,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 0
+   },
+   "classificacao": {
+    "toffoli": 769,
+    "toffoli_depth": 769,
+    "depth": 2069,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 3606
+   },
+   "lookups": {
+    "toffoli": 0,
+    "toffoli_depth": 0,
+    "depth": 266,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 1000
+   },
+   "mod_add_sub": {
+    "toffoli": 2975,
+    "toffoli_depth": 2975,
+    "depth": 7252,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 11430
+   },
+   "divsteps_div:zero": {
+    "toffoli": 255,
+    "toffoli_depth": 255,
+    "depth": 384,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 1148
+   },
+   "divsteps_div:F": {
+    "toffoli": 608867,
+    "toffoli_depth": 607801,
+    "depth": 1344683,
+    "measurements": 533,
+    "phase_fixes": 0,
+    "gates": 1488454
+   },
+   "divsteps_div:acc": {
+    "toffoli": 238246,
+    "toffoli_depth": 238245,
+    "depth": 752971,
+    "measurements": 256,
+    "phase_fixes": 0,
+    "gates": 909248
+   },
+   "divsteps_div:R": {
+    "toffoli": 619612,
+    "toffoli_depth": 617554,
+    "depth": 1374270,
+    "measurements": 0,
+    "phase_fixes": 533,
+    "gates": 1555865
+   },
+   "divsteps_div:phase": {
+    "toffoli": 400398,
+    "toffoli_depth": 400397,
+    "depth": 1439061,
+    "measurements": 0,
+    "phase_fixes": 256,
+    "gates": 1572635
+   },
+   "divsteps_div:end": {
+    "toffoli": 255,
+    "toffoli_depth": 255,
+    "depth": 510,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 1148
+   },
+   "divsteps_div": {
+    "toffoli": 1867633,
+    "toffoli_depth": 1864507,
+    "depth": 4911879,
+    "measurements": 789,
+    "phase_fixes": 789,
+    "gates": 5528498
+   },
+   "mod_square_sub": {
+    "toffoli": 183572,
+    "toffoli_depth": 183317,
+    "depth": 891259,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 983052
+   },
+   "divsteps_mul:zero": {
+    "toffoli": 200454,
+    "toffoli_depth": 200454,
+    "depth": 720043,
+    "measurements": 256,
+    "phase_fixes": 0,
+    "gates": 787724
+   },
+   "divsteps_mul:F": {
+    "toffoli": 608867,
+    "toffoli_depth": 607801,
+    "depth": 1344808,
+    "measurements": 533,
+    "phase_fixes": 0,
+    "gates": 1488454
+   },
+   "divsteps_mul:acc": {
+    "toffoli": 474252,
+    "toffoli_depth": 474251,
+    "depth": 1490323,
+    "measurements": 0,
+    "phase_fixes": 256,
+    "gates": 1799294
+   },
+   "divsteps_mul:R": {
+    "toffoli": 619612,
+    "toffoli_depth": 617554,
+    "depth": 1374270,
+    "measurements": 0,
+    "phase_fixes": 533,
+    "gates": 1555865
+   },
+   "divsteps_mul:phase": {
+    "toffoli": 0,
+    "toffoli_depth": 0,
+    "depth": 0,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 251
+   },
+   "divsteps_mul:end": {
+    "toffoli": 255,
+    "toffoli_depth": 255,
+    "depth": 513,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 1148
+   },
+   "divsteps_mul": {
+    "toffoli": 1903440,
+    "toffoli_depth": 1900315,
+    "depth": 4929957,
+    "measurements": 789,
+    "phase_fixes": 789,
+    "gates": 5632736
+   },
+   "mod_neg": {
+    "toffoli": 1017,
+    "toffoli_depth": 1017,
+    "depth": 2326,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 4447
+   },
+   "transicoes": {
+    "toffoli": 16,
+    "toffoli_depth": 16,
+    "depth": 1111,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 1132
+   },
+   "descomputacao": {
+    "toffoli": 769,
+    "toffoli_depth": 769,
+    "depth": 2066,
+    "measurements": 0,
+    "phase_fixes": 0,
+    "gates": 3604
+   }
+  },
+  "gate_counts": {
+   "cx": 6568302,
+   "x": 216291,
+   "and_c": 685309,
+   "ccx": 2595410,
+   "and_u": 685309,
+   "cswap": 679472,
+   "mbu": 1578,
+   "swap": 736256,
+   "zfix": 1578
+  },
+  "pico": {
+   "total": 903,
+   "fisico": {
+    "X": 256,
+    "Y": 256,
+    "controle/endereço": 1,
+    "ancillas do pool (inclui cg)": 390
+   },
+   "fase_do_pico": "divsteps_div (bloco DIV): caminhada",
+   "pico_por_fase_do_bloco": {
+    "zero": 767,
+    "F": 901,
+    "acc": 901,
+    "R": 901,
+    "phase": 901,
+    "end": 901
+   },
+   "pico_global (produto escalado)": {
+    "total": 903,
+    "decomposicao": {
+     "Y": 256,
+     "zf ([w = 0])": 1,
+     "z": 7,
+     "pilha K": 32,
+     "fv (coeficiente final, Wv(T))": 290,
+     "σ (sinal de f)": 1,
+     "acc": 256,
+     "aritmética (ancillas do Horner/halving)": 58,
+     "controle/endereço": 1,
+     "cg (caso geral)": 1
+    },
+    "nota": "os qubits físicos de X são emprestados ao pool durante D/M e reaparecem aqui como fv/acc/ancillas; RA/RB já foram zerados (f = ±1, gv = ±p)"
+   },
+   "pico_da_caminhada": {
+    "total_bloco": 901,
+    "onde": "U_0: núcleo (b, s, extensões de sinal, somadores híbridos)",
+    "layout (Wfg, Wv) antes/depois": [
+     257,
+     2,
+     257,
+     3
+    ],
+    "decomposicao": {
+     "Y": 256,
+     "zf ([w = 0])": 1,
+     "z": 7,
+     "pilha K": 32,
+     "RA/RB (campos g, fv | f, gv)": 520,
+     "b, s": 2,
+     "carries do somador híbrido (L_k)": 83,
+     "controle/endereço": 1,
+     "cg (caso geral)": 1
+    },
+    "formula": "2R + n + K + O(log n)",
+    "2R + n + K": 872,
+    "total": 903
+   },
+   "registradores_caminhada_2R+K+Wz": 623,
+   "pico_por_etapa_ancillas": {
+    "classificacao": 257,
+    "lookups": 257,
+    "mod_add_sub": 315,
+    "divsteps_div": 390,
+    "divsteps_mul": 390,
+    "mod_square_sub": 259,
+    "mod_neg": 55,
+    "transicoes": 6,
+    "descomputacao": 257
+   }
+  }
+ },
+ "variantes": [
+  {
+   "variante": "orcamentada",
+   "w": 1,
+   "backend": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=58, cmp=gidney, zero_safe)",
+   "qubits": 903,
+   "toffoli": 3960191,
+   "toffoli_depth": 3953685,
+   "depth": 10748185,
+   "gates": 12169505,
+   "medicoes_mbu": 1578,
+   "correcoes_zfix": 1578,
+   "and_u (descomputações por medição)": 685309,
+   "TQ": 3576052473,
+   "checks": {
+    "qubits_medidos_igual_formula": true,
+    "toffoli_medido_igual_formula": true,
+    "etapas_medidas_igual_formula": true,
+    "mbu_igual_zfix_igual_2(T+n)": true,
+    "pool_limpo_ao_fim": true
+   },
+   "segundos_contagem": 13.18,
+   "toffoli_formula": 3960191,
+   "qubits_formula": 903,
+   "falha_por_adicao_upper95": 0.000151020028582426
+  },
+  {
+   "variante": "exata",
+   "w": 1,
+   "backend": "SparseBackend(q=2^256-4294968273, exato, K=256, B=17, cmp=ttk)",
+   "qubits": 892,
+   "toffoli": 9479281,
+   "toffoli_depth": 9472715,
+   "depth": 22790252,
+   "gates": 31878831,
+   "medicoes_mbu": 1578,
+   "correcoes_zfix": 1578,
+   "and_u (descomputações por medição)": 4756219,
+   "TQ": 8455518652,
+   "checks": {
+    "qubits_medidos_igual_formula": true,
+    "toffoli_medido_igual_formula": true,
+    "etapas_medidas_igual_formula": true,
+    "mbu_igual_zfix_igual_2(T+n)": true,
+    "pool_limpo_ao_fim": true
+   },
+   "segundos_contagem": 42.72,
+   "toffoli_por_etapa": {
+    "c": 0,
+    "classificacao": 769,
+    "lookups": 0,
+    "mod_add_sub": 10055,
+    "divsteps_div": 4035195,
+    "mod_square_sub": 1020486,
+    "divsteps_mul": 4410536,
+    "mod_neg": 1455,
+    "transicoes": 16,
+    "descomputacao": 769
+   },
+   "falha_por_adicao_upper95": 0.00012096065542038433
+  },
+  {
+   "variante": "orcamentada_B16",
+   "w": 1,
+   "backend": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=16, cmp=ttk, zero_safe)",
+   "qubits": 892,
+   "toffoli": 4316825,
+   "toffoli_depth": 4298739,
+   "depth": 10805760,
+   "gates": 13060877,
+   "medicoes_mbu": 1578,
+   "correcoes_zfix": 1578,
+   "and_u (descomputações por medição)": 750421,
+   "TQ": 3850607900,
+   "checks": {
+    "qubits_medidos_igual_formula": true,
+    "toffoli_medido_igual_formula": true,
+    "etapas_medidas_igual_formula": true,
+    "mbu_igual_zfix_igual_2(T+n)": true,
+    "pool_limpo_ao_fim": true
+   },
+   "segundos_contagem": 14.34,
+   "toffoli_por_etapa": {
+    "c": 0,
+    "classificacao": 769,
+    "lookups": 0,
+    "mod_add_sub": 3355,
+    "divsteps_div": 2014035,
+    "mod_square_sub": 228926,
+    "divsteps_mul": 2067888,
+    "mod_neg": 1067,
+    "transicoes": 16,
+    "descomputacao": 769
+   },
+   "falha_por_adicao_upper95": 0.000151020028582426
+  },
+  {
+   "variante": "orcamentada janelada w=4",
+   "w": 4,
+   "backend": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=58, cmp=gidney, zero_safe)",
+   "qubits": 906,
+   "toffoli": 3960540,
+   "toffoli_depth": 3954024,
+   "depth": 10792752,
+   "gates": 12213550,
+   "medicoes_mbu": 1578,
+   "correcoes_zfix": 1578,
+   "and_u (descomputações por medição)": 685658,
+   "TQ": 3588249240,
+   "checks": {
+    "qubits_medidos_igual_formula": true,
+    "toffoli_medido_igual_formula": true,
+    "etapas_medidas_igual_formula": true,
+    "mbu_igual_zfix_igual_2(T+n)": true,
+    "pool_limpo_ao_fim": true
+   },
+   "segundos_contagem": 13.18,
+   "toffoli_por_etapa": {
+    "c": 10,
+    "classificacao": 813,
+    "lookups": 112,
+    "mod_add_sub": 2975,
+    "divsteps_div": 1867633,
+    "mod_square_sub": 183572,
+    "divsteps_mul": 1903440,
+    "mod_neg": 1017,
+    "transicoes": 155,
+    "descomputacao": 813
+   },
+   "falha_por_adicao_upper95": 0.000151020028582426
+  }
+ ],
+ "falha": {
+  "hipotese": "entradas uniformes (w = x2 − x1 e x1 − x3 pseudoaleatórios); entradas estruturadas falham deterministicamente (ver divsteps_params, structured_inputs); w = 0 usa w* conferido",
+  "caminhadas_por_componente": {
+   "nonterminating": {
+    "descricao": "não termina em T passos",
+    "por_inversao": 1.8e-05,
+    "por_inversao_upper95": 3.141022223212166e-05,
+    "contagem": 9,
+    "N": 500000,
+    "por_adicao": 3.6e-05,
+    "por_adicao_upper95": 6.282044446424332e-05
+   },
+   "width_overflow": {
+    "descricao": "estouro de largura (Wfg/Wv)",
+    "por_inversao": 2.8e-05,
+    "por_inversao_upper95": 4.377262661270644e-05,
+    "contagem": 14,
+    "N": 500000,
+    "por_adicao": 5.6e-05,
+    "por_adicao_upper95": 8.754525322541288e-05
+   },
+   "stack_overflow": {
+    "descricao": "estouro da pilha (K)",
+    "por_inversao": 6e-06,
+    "por_inversao_upper95": 1.5507239340158795e-05,
+    "contagem": 3,
+    "N": 500000,
+    "por_adicao": 1.2e-05,
+    "por_adicao_upper95": 3.101447868031759e-05
+   },
+   "z_overflow": {
+    "descricao": "estouro de z (Wz)",
+    "por_inversao": 0.0,
+    "por_inversao_upper95": 5.991446598296868e-06,
+    "contagem": 0,
+    "N": 500000,
+    "por_adicao": 0.0,
+    "por_adicao_upper95": 1.1982893196593736e-05
+   }
+  },
+  "caminhadas_total": {
+   "por_inversao": 4.2e-05,
+   "por_inversao_upper95": 6.0480327710192164e-05,
+   "por_adicao": 8.4e-05,
+   "por_adicao_upper95": 0.00012096065542038433,
+   "contagem": 21,
+   "N": 500000
+  },
+  "aritmetica_por_componente": {
+   "produto escalado (D 1×, M 1× direto; o inverso é exato)": 1.3731422728117384e-05,
+   "mod_mul_add n×n (D: T' da correção de fase; M: T' ← λ·e)": 9.559096644743553e-06,
+   "quadrado (mod_square_sub controlado)": 6.698073261649645e-06,
+   "mod_add/mod_sub do caminho geral (5×)": 5.587936295105289e-08,
+   "mod_neg (passo f)": 1.490116458002788e-08
+  },
+  "aritmetica_total": 3.0059373162041663e-05,
+  "uniao_por_adicao": 0.00011405937316204166,
+  "uniao_por_adicao_upper95": 0.000151020028582426,
+  "orcamento_por_adicao": 0.0002,
+  "dentro_do_orcamento": true,
+  "por_execucao_de_shor_w1 (2(n+1) adições, união)": 0.058626517805289415,
+  "por_execucao_de_shor_w1_upper95": 0.07762429469136696,
+  "gu_et_al_tabela_S4": {
+   "multiplicadores (carry/comparação)": 7.07e-05,
+   "tempo de parada e tamanho dos inteiros": 7.56e-05,
+   "parada antecipada e registrador z": 6.18e-06,
+   "pilha de histórico": 6.8e-06,
+   "carry do quadrado fundido": 6e-07,
+   "uniao": 0.0001599
+  },
+  "correspondencia_S4": {
+   "multiplicadores (carry/comparação)": 2.3361299900392018e-05,
+   "tempo de parada e tamanho dos inteiros": 9.2e-05,
+   "parada antecipada e registrador z": 0.0,
+   "pilha de histórico": 1.2e-05,
+   "carry do quadrado fundido": 6.698073261649645e-06
+  }
+ },
+ "tradeoffs": [
+  {
+   "T": 533,
+   "jstore": 5,
+   "R": 292,
+   "K": 57,
+   "Wz": 7,
+   "qubits": 928,
+   "toffoli": 3972809,
+   "toffoli_caminhadas": 2488776,
+   "falha_caminhada_por_inversao": 4.6e-05,
+   "falha_caminhada_por_inversao_upper95": 6.517014421497669e-05,
+   "falha_aritmetica_por_adicao": 3.0059373162041663e-05,
+   "falha_por_adicao_upper95": 0.00016039966159199504,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 913,
+   "toffoli_B16": 4349079
+  },
+  {
+   "T": 533,
+   "jstore": 6,
+   "R": 292,
+   "K": 41,
+   "Wz": 7,
+   "qubits": 912,
+   "toffoli": 3958475,
+   "toffoli_caminhadas": 2462154,
+   "falha_caminhada_por_inversao": 4.8e-05,
+   "falha_caminhada_por_inversao_upper95": 6.750414821463903e-05,
+   "falha_aritmetica_por_adicao": 3.0059373162041663e-05,
+   "falha_por_adicao_upper95": 0.00016506766959131972,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 899,
+   "toffoli_B16": 4324905
+  },
+  {
+   "T": 533,
+   "jstore": 7,
+   "R": 292,
+   "K": 32,
+   "Wz": 7,
+   "qubits": 903,
+   "toffoli": 3960191,
+   "toffoli_caminhadas": 2456958,
+   "falha_caminhada_por_inversao": 4.2e-05,
+   "falha_caminhada_por_inversao_upper95": 6.0480327710192164e-05,
+   "falha_aritmetica_por_adicao": 3.0059373162041663e-05,
+   "falha_por_adicao_upper95": 0.000151020028582426,
+   "dentro_do_orcamento": true,
+   "escolhida": true,
+   "qubits_B16": 892,
+   "toffoli_B16": 4316825
+  },
+  {
+   "T": 545,
+   "jstore": 5,
+   "R": 304,
+   "K": 56,
+   "Wz": 7,
+   "qubits": 939,
+   "toffoli": 3982297,
+   "toffoli_caminhadas": 2504324,
+   "falha_caminhada_por_inversao": 3.4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.099802671619107e-05,
+   "falha_aritmetica_por_adicao": 3.023818713704363e-05,
+   "falha_por_adicao_upper95": 0.00013223424056942577,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 936,
+   "toffoli_B16": 4301739
+  },
+  {
+   "T": 545,
+   "jstore": 6,
+   "R": 304,
+   "K": 40,
+   "Wz": 7,
+   "qubits": 923,
+   "toffoli": 3967363,
+   "toffoli_caminhadas": 2477102,
+   "falha_caminhada_por_inversao": 3.6e-05,
+   "falha_caminhada_por_inversao_upper95": 5.3383076624246756e-05,
+   "falha_aritmetica_por_adicao": 3.023818713704363e-05,
+   "falha_por_adicao_upper95": 0.00013700434038553714,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 922,
+   "toffoli_B16": 4277393
+  },
+  {
+   "T": 545,
+   "jstore": 7,
+   "R": 304,
+   "K": 30,
+   "Wz": 7,
+   "qubits": 914,
+   "toffoli": 3962907,
+   "toffoli_caminhadas": 2465734,
+   "falha_caminhada_por_inversao": 4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.812351095773787e-05,
+   "falha_aritmetica_por_adicao": 3.023818713704363e-05,
+   "falha_por_adicao_upper95": 0.00014648520905251937,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 914,
+   "toffoli_B16": 4268269
+  },
+  {
+   "T": 560,
+   "jstore": 5,
+   "R": 319,
+   "K": 56,
+   "Wz": 7,
+   "qubits": 966,
+   "toffoli": 3946250,
+   "toffoli_caminhadas": 2486028,
+   "falha_caminhada_por_inversao": 3.4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.099802671619107e-05,
+   "falha_aritmetica_por_adicao": 3.046170460579609e-05,
+   "falha_por_adicao_upper95": 0.00013245775803817823,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 966,
+   "toffoli_B16": 4253862
+  },
+  {
+   "T": 560,
+   "jstore": 6,
+   "R": 319,
+   "K": 40,
+   "Wz": 7,
+   "qubits": 952,
+   "toffoli": 3922046,
+   "toffoli_caminhadas": 2451072,
+   "falha_caminhada_por_inversao": 3.6e-05,
+   "falha_caminhada_por_inversao_upper95": 5.3383076624246756e-05,
+   "falha_aritmetica_por_adicao": 3.046170460579609e-05,
+   "falha_por_adicao_upper95": 0.0001372278578542896,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 952,
+   "toffoli_B16": 4229658
+  },
+  {
+   "T": 560,
+   "jstore": 7,
+   "R": 319,
+   "K": 30,
+   "Wz": 7,
+   "qubits": 944,
+   "toffoli": 3913584,
+   "toffoli_caminhadas": 2436466,
+   "falha_caminhada_por_inversao": 4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.812351095773787e-05,
+   "falha_aritmetica_por_adicao": 3.046170460579609e-05,
+   "falha_por_adicao_upper95": 0.00014670872652127183,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 944,
+   "toffoli_B16": 4221196
+  },
+  {
+   "T": 590,
+   "jstore": 5,
+   "R": 349,
+   "K": 56,
+   "Wz": 8,
+   "qubits": 1027,
+   "toffoli": 3896880,
+   "toffoli_caminhadas": 2477536,
+   "falha_caminhada_por_inversao": 3.4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.099802671619107e-05,
+   "falha_aritmetica_por_adicao": 3.090873954330101e-05,
+   "falha_por_adicao_upper95": 0.00013290479297568315,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 1027,
+   "toffoli_B16": 4208992
+  },
+  {
+   "T": 590,
+   "jstore": 6,
+   "R": 349,
+   "K": 40,
+   "Wz": 8,
+   "qubits": 1013,
+   "toffoli": 3872756,
+   "toffoli_caminhadas": 2442660,
+   "falha_caminhada_por_inversao": 3.6e-05,
+   "falha_caminhada_por_inversao_upper95": 5.3383076624246756e-05,
+   "falha_aritmetica_por_adicao": 3.090873954330101e-05,
+   "falha_por_adicao_upper95": 0.00013767489279179452,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 1013,
+   "toffoli_B16": 4184868
+  },
+  {
+   "T": 590,
+   "jstore": 7,
+   "R": 349,
+   "K": 30,
+   "Wz": 8,
+   "qubits": 1005,
+   "toffoli": 3865494,
+   "toffoli_caminhadas": 2429254,
+   "falha_caminhada_por_inversao": 4e-05,
+   "falha_caminhada_por_inversao_upper95": 5.812351095773787e-05,
+   "falha_aritmetica_por_adicao": 3.090873954330101e-05,
+   "falha_por_adicao_upper95": 0.00014715576145877675,
+   "dentro_do_orcamento": true,
+   "escolhida": false,
+   "qubits_B16": 1005,
+   "toffoli_B16": 4177606
+  }
+ ],
+ "janelas": [
+  {
+   "w": 1,
+   "qubits": 903,
+   "toffoli_por_adicao": 3960191,
+   "toffoli_lookups_classificacao": 1554,
+   "adicoes_por_shor": 514,
+   "toffoli_por_shor": 2035538174,
+   "falha_por_shor_uniao": 0.07762429469136696,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 2,
+   "qubits": 904,
+   "toffoli_por_adicao": 3960233,
+   "toffoli_lookups_classificacao": 1596,
+   "adicoes_por_shor": 258,
+   "toffoli_por_shor": 1021740114,
+   "falha_por_shor_uniao": 0.03896316737426591,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 3,
+   "qubits": 905,
+   "toffoli_por_adicao": 3960331,
+   "toffoli_lookups_classificacao": 1694,
+   "adicoes_por_shor": 172,
+   "toffoli_por_shor": 681176932,
+   "falha_por_shor_uniao": 0.025975444916177273,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 4,
+   "qubits": 906,
+   "toffoli_por_adicao": 3960540,
+   "toffoli_lookups_classificacao": 1903,
+   "adicoes_por_shor": 130,
+   "toffoli_por_shor": 514870200,
+   "falha_por_shor_uniao": 0.01963260371571538,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 5,
+   "qubits": 907,
+   "toffoli_por_adicao": 3960943,
+   "toffoli_lookups_classificacao": 2306,
+   "adicoes_por_shor": 104,
+   "toffoli_por_shor": 411938072,
+   "falha_por_shor_uniao": 0.015706082972572304,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 6,
+   "qubits": 908,
+   "toffoli_por_adicao": 3961792,
+   "toffoli_lookups_classificacao": 3155,
+   "adicoes_por_shor": 86,
+   "toffoli_por_shor": 340714112,
+   "falha_por_shor_uniao": 0.012987722458088637,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 7,
+   "qubits": 909,
+   "toffoli_por_adicao": 3963496,
+   "toffoli_lookups_classificacao": 4859,
+   "adicoes_por_shor": 74,
+   "toffoli_por_shor": 293298704,
+   "falha_por_shor_uniao": 0.011175482115099524,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  },
+  {
+   "w": 8,
+   "qubits": 910,
+   "toffoli_por_adicao": 3966934,
+   "toffoli_lookups_classificacao": 8297,
+   "adicoes_por_shor": 66,
+   "toffoli_por_shor": 261817644,
+   "falha_por_shor_uniao": 0.009967321886440117,
+   "nota": "tabela da 1ª janela ([i]G); as demais janelas têm o mesmo custo a menos de poucos Toffolis de lookup"
+  }
+ ],
+ "validacao": [
+  {
+   "variante": "orcamentada",
+   "backend": "SparseBackend(q=2^256-4294968273, W=58, K=27, B=58, cmp=gidney, zero_safe)",
+   "semente": 261022367,
+   "casos": 95,
+   "aleatorios_ctrl1": 64,
+   "ctrl0": 26,
+   "especiais": [
+    "R=O, c=1",
+    "R=O, c=0",
+    "R=G (dobro), c=1",
+    "R=−G, c=1",
+    "R=−2G, c=1",
+    "R=G, c=0",
+    "R=2G, c=1"
+   ],
+   "sucessos": 95,
+   "falhas": 0,
+   "falhas_detectadas": [],
+   "falhas_silenciosas": [],
+   "falhas_previstas_pelo_modelo_de_caminhada": [],
+   "qubits_simulados": 903,
+   "segundos": 9.7,
+   "verificacoes": "StreamSimBuilder: and_c com alvo 0, and_u com alvo = AND, mbu registra e zera, zfix exige o valor medido em TODOS os casos, todas as chaves fechadas; saída == Curve.add; ancillas limpas; controle preservado"
+  },
+  {
+   "variante": "exata (aritmética)",
+   "backend": "SparseBackend(q=2^256-4294968273, exato, K=256, B=17, cmp=ttk)",
+   "semente": 261022367,
+   "casos": 95,
+   "aleatorios_ctrl1": 64,
+   "ctrl0": 26,
+   "especiais": [
+    "R=O, c=1",
+    "R=O, c=0",
+    "R=G (dobro), c=1",
+    "R=−G, c=1",
+    "R=−2G, c=1",
+    "R=G, c=0",
+    "R=2G, c=1"
+   ],
+   "sucessos": 95,
+   "falhas": 0,
+   "falhas_detectadas": [],
+   "falhas_silenciosas": [],
+   "falhas_previstas_pelo_modelo_de_caminhada": [],
+   "qubits_simulados": 892,
+   "segundos": 33.6,
+   "verificacoes": "StreamSimBuilder: and_c com alvo 0, and_u com alvo = AND, mbu registra e zera, zfix exige o valor medido em TODOS os casos, todas as chaves fechadas; saída == Curve.add; ancillas limpas; controle preservado"
+  }
+ ],
+ "controle_negativo": {
+  "casos": [
+   "estruturado x = 1, c = 0",
+   "aleatorio",
+   "estruturado x = 2, c = 0",
+   "aleatorio, c = 0"
+  ],
+  "previstas_pelo_modelo": [
+   0,
+   2
+  ],
+  "previsoes": [
+   [
+    "D:width",
+    "D:stack",
+    "D:z",
+    "M:width",
+    "M:stack",
+    "M:z"
+   ],
+   [],
+   [
+    "D:width",
+    "D:stack",
+    "D:z",
+    "M:width",
+    "M:stack",
+    "M:z"
+   ],
+   []
+  ],
+  "detectadas": [
+   0,
+   2
+  ],
+  "sucessos": 2,
+  "falhas_silenciosas": [],
+  "erros": [
+   "and_c #250008 com alvo != 0 em 1 caso(s) (1º caso: 0)",
+   "and_c #263985 com alvo != 0 em 1 caso(s) (1º caso: 1)"
+  ],
+  "ok": true,
+  "segundos": 9.5
+ },
+ "comparacao": [
+  {
+   "trabalho": "ESTE TRABALHO — divsteps (controlada, casos excepcionais exatos)",
+   "qubits": 903,
+   "toffoli": 3960191,
+   "toffoli_depth": 3953685,
+   "TQ": 3576052473,
+   "nota": "orçamentada (W 58, K 27; T 533, jstore 7)",
+   "razao_qubits_vs_este": 1.0,
+   "razao_toffoli_vs_este": 1.0
+  },
+  {
+   "trabalho": "nosso Euclides (Schrottenloher Alg. 1), cdkm",
+   "qubits": 1626,
+   "toffoli": 7921731,
+   "TQ": 12880734606,
+   "nota": "exato",
+   "razao_qubits_vs_este": 1.801,
+   "razao_toffoli_vs_este": 2.0
+  },
+  {
+   "trabalho": "nosso Euclides, lean",
+   "qubits": 1879,
+   "toffoli": 4780705,
+   "TQ": 8982944695,
+   "nota": "exato",
+   "razao_qubits_vs_este": 2.081,
+   "razao_toffoli_vs_este": 1.207
+  },
+  {
+   "trabalho": "Gu et al. 2026 (arXiv:2610.22367), Tabela S3 — divsteps com decodificação",
+   "qubits": 935,
+   "toffoli": 4000000.0,
+   "nota": "adição de pontos não controlada; TQ 3,7·10⁹",
+   "TQ": 3740000000.0,
+   "razao_qubits_vs_este": 1.035,
+   "razao_toffoli_vs_este": 1.01
+  },
+  {
+   "trabalho": "Gu et al. 2026, Tabela S3 — Euclides especializado (SI II.2)",
+   "qubits": 843,
+   "toffoli": 21000000.0,
+   "nota": "TQ 1,7·10¹⁰",
+   "TQ": 17703000000.0,
+   "razao_qubits_vs_este": 0.934,
+   "razao_toffoli_vs_este": 5.303
+  },
+  {
+   "trabalho": "Gu et al. 2026, Tabela S3 — Luo et al. (caminhada de Euclides empacotada)",
+   "qubits": 838,
+   "toffoli": 70000000.0,
+   "nota": "TQ 5,8·10¹⁰",
+   "TQ": 58660000000.0,
+   "razao_qubits_vs_este": 0.928,
+   "razao_toffoli_vs_este": 17.676
+  },
+  {
+   "trabalho": "Schrottenloher 2026 (arXiv:2606.02235) — espaço-otimizado, secp256k1",
+   "qubits": 1192,
+   "toffoli": 2392354.9082608987,
+   "nota": "Tabela 1 (sem a janela); 2^21,19",
+   "TQ": 2851687050.6469913,
+   "razao_qubits_vs_este": 1.32,
+   "razao_toffoli_vs_este": 0.604
+  },
+  {
+   "trabalho": "Schrottenloher 2026 — portas-otimizado, secp256k1",
+   "qubits": 1446,
+   "toffoli": 1864038.2064938329,
+   "nota": "Tabela 1; Gu et al. S3: 1,9·10⁶ / 1446",
+   "TQ": 2695399246.590082,
+   "razao_qubits_vs_este": 1.601,
+   "razao_toffoli_vs_este": 0.471
+  },
+  {
+   "trabalho": "Roetteler et al. 2017 (ASIACRYPT) — adição controlada, n = 256",
+   "qubits": 2330,
+   "toffoli": 246093750.0,
+   "nota": "Tabela 2: 1,26·10¹¹ Toffolis no Shor completo ÷ 2n adições",
+   "TQ": 573398437500.0,
+   "razao_qubits_vs_este": 2.58,
+   "razao_toffoli_vs_este": 62.142
+  }
+ ],
+ "meta": {
+  "qubits_lt_1000": true,
+  "faixa_alvo": [
+   843,
+   935
+  ],
+  "dentro_da_faixa": true,
+  "nota": "abaixo dos 935 qubits do circuito de divsteps de Gu et al. (Tabela S3) com a adição CONTROLADA e os casos excepcionais exatos; Toffolis ≈ 0,99× os do artigo (4,0·10⁶)"
+ },
+ "segundos_total": 139.4,
+ "pico_rss_mb": 136.6
+}

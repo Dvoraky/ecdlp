@@ -1,0 +1,13 @@
+# Diretório excluído do repositório remoto
+/documentos/
+
+# Python / pytest / ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/

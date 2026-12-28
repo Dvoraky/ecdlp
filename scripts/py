@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Executa o Python do venv com limite rígido de memória (cgroup v2 via systemd-run).
+# Todos os processos compartilham a slice "ecdlp.slice" (teto TOTAL, ver scripts/setup_slice.sh);
+# cada processo tem ainda um teto individual MEM (padrão 4G). Sem swap.
+# Uso: scripts/py [args do python...]     ex.: scripts/py -m pytest tests/test_arith.py
+#      MEM=2G scripts/py script.py
+PY="${PY:-python3}"   # defina PY=/caminho/do/venv/bin/python para usar o ambiente do projeto
+MEM="${MEM:-4G}"
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}"
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-2}"
+export MKL_NUM_THREADS="${MKL_NUM_THREADS:-2}"
+export RAYON_NUM_THREADS="${RAYON_NUM_THREADS:-2}"
+export QISKIT_PARALLEL="${QISKIT_PARALLEL:-FALSE}"
+export QISKIT_NUM_PROCS="${QISKIT_NUM_PROCS:-1}"
+exec systemd-run --user --scope --quiet --slice=ecdlp.slice \
+  -p MemoryMax="$MEM" -p MemorySwapMax=0 \
+  "$PY" "$@"
